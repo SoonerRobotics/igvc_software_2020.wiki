@@ -1,0 +1,5 @@
+# Setup
+
+1. Add Adafruit SAMD boards to Arduino IDE Board Manager using [this page](https://learn.adafruit.com/adafruit-feather-m0-radio-with-rfm69-packet-radio/setup) and then [this page](https://learn.adafruit.com/adafruit-feather-m0-radio-with-rfm69-packet-radio/using-with-arduino-ide). Make sure to install the drivers on the second page if you are on Windows.
+2. Download the Radiohead library [here](https://github.com/adafruit/RadioHead/archive/master.zip) and then extract it into your Arduino libraries folder which is in `Documents\Arduino\libraries` on Windows.
+3. You're now ready to go. In the Arduino IDE, go to Tools > Board and select "Adafruit Feather M0" and select the correct COM port. Test that you can upload using the Blink example under File > Examples > 01.Basics > Blink. The LED next to the USB port should blink at 1Hz.
