@@ -1,6 +1,6 @@
 # Setup
 
-Clone the YDLIDAR repo into the `src` folder https://github.com/YDLIDAR/ydlidar_ros This should already be included in our repo via a submodule.
+Clone the YDLIDAR repo into the `src` folder https://github.com/YDLIDAR/ydlidar_ros This should already be included in our repo via a submodule. Pull submodules using `git submodule update --init --recursive --remote` from the root `igvc_software_2020` directory.
 
 Run catkin_make in `igvc_ws` to build ydlidar_node and ydlidar_client
 
